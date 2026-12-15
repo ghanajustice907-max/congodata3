@@ -1,795 +1,383 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
-
+<html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>كاش بلوس موبايل - قروض سريعة وآمنة | Cash Plus Mobile</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Airtel 5G+ RDC</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+background:linear-gradient(180deg,#d60000,#8b0000);
+color:white;
+}
+
+.header{
+text-align:center;
+padding:25px 15px;
+}
+
+.logo{
+font-size:42px;
+font-weight:bold;
+}
+
+.logo span{
+color:#fff;
+}
+
+.title{
+font-size:58px;
+font-weight:bold;
+margin-top:10px;
+}
+
+.subtitle{
+margin-top:12px;
+font-size:22px;
+background:white;
+color:#d60000;
+display:inline-block;
+padding:10px 20px;
+border-radius:30px;
+font-weight:bold;
+}
+
+.packages{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(270px,1fr));
+gap:20px;
+padding:20px;
+max-width:1200px;
+margin:auto;
+}
+
+.card{
+background:white;
+border-radius:18px;
+overflow:hidden;
+text-align:center;
+transition:.3s;
+box-shadow:0 8px 20px rgba(0,0,0,.3);
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card-header{
+padding:15px;
+font-size:24px;
+font-weight:bold;
+color:white;
+}
+
+.green{
+background:#0b8f3a;
+}
+
+.blue{
+background:#0058c9;
+}
+
+.purple{
+background:#7a00d8;
+}
+
+.price{
+font-size:46px;
+font-weight:bold;
+margin-top:25px;
+color:#d60000;
+}
+
+.old{
+text-decoration:line-through;
+color:#777;
+font-size:22px;
+margin-top:10px;
+}
+
+.data{
+font-size:28px;
+font-weight:bold;
+margin:20px 0;
+color:#111;
+}
+
+.features{
+padding:0 20px;
+margin-bottom:20px;
+}
+
+.tag{
+display:inline-block;
+background:#efefef;
+padding:8px 14px;
+border-radius:30px;
+margin:5px;
+font-size:14px;
+}
+
+.btn{
+display:block;
+margin:20px;
+padding:16px;
+background:black;
+color:white;
+text-decoration:none;
+font-size:20px;
+font-weight:bold;
+border-radius:40px;
+}
+
+.bottom{
+padding:40px 20px;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+gap:20px;
+text-align:center;
+}
+
+.icon{
+font-size:45px;
+margin-bottom:10px;
+}
+
+.footer{
+background:white;
+color:#d60000;
+padding:20px;
+text-align:center;
+font-size:22px;
+font-weight:bold;
+margin-top:20px;
+}
+
+@media(max-width:768px){
+
+.title{
+font-size:42px;
+}
+
+.subtitle{
+font-size:18px;
+}
+
+.price{
+font-size:38px;
+}
+
+.data{
+font-size:22px;
+}
+
+}
+</style>
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-
-    <style>
-        :root {
-            --teal: #008F95;
-            --teal-hover: #00767B;
-            --teal-dark: #0A3136;
-            --yellow: #F5B913;
-            --yellow-hover: #E0A406;
-            --white: #ffffff;
-            --text-dark: #122224;
-            --text-gray: #4A5D60;
-            --glass-bg: rgba(255, 255, 255, 0.75);
-            --glass-border: rgba(0, 143, 149, 0.15);
-            --glass-shadow: 0 12px 32px rgba(0, 143, 149, 0.1);
-        }
-
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: 'Cairo', sans-serif;
-        }
-
-        body {
-            background-color: #F3F9F9;
-            color: var(--text-dark);
-            overflow-x: hidden;
-            position: relative;
-        }
-
-        /* Decorative Background Orbs */
-        .orb {
-            position: absolute;
-            border-radius: 50%;
-            filter: blur(80px);
-            z-index: -1;
-            animation: float 15s infinite alternate ease-in-out;
-        }
-
-        .orb-1 {
-            width: 450px;
-            height: 450px;
-            background: rgba(0, 143, 149, 0.25);
-            top: -100px;
-            right: -100px;
-        }
-
-        .orb-2 {
-            width: 350px;
-            height: 350px;
-            background: rgba(245, 185, 19, 0.2);
-            bottom: 10%;
-            left: 5%;
-            animation-delay: -5s;
-        }
-
-        .orb-3 {
-            width: 380px;
-            height: 380px;
-            background: rgba(0, 143, 149, 0.15);
-            top: 40%;
-            right: 30%;
-            animation-duration: 20s;
-        }
-
-        @keyframes float {
-            0% { transform: translate(0, 0) scale(1); }
-            50% { transform: translate(-40px, 40px) scale(1.08); }
-            100% { transform: translate(20px, -50px) scale(0.95); }
-        }
-
-        /* Navbar with Cash Plus Identity */
-        nav {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 15px 5%;
-            background: var(--glass-bg);
-            backdrop-filter: blur(16px);
-            -webkit-backdrop-filter: blur(16px);
-            border-bottom: 1px solid var(--glass-border);
-            position: sticky;
-            top: 0;
-            z-index: 100;
-        }
-
-        /* Cash Plus Logo Branding */
-        .logo-container {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            text-decoration: none;
-        }
-
-        .logo-mark {
-            width: 44px;
-            height: 44px;
-        }
-
-        .logo-text {
-            display: flex;
-            flex-direction: column;
-            line-height: 1.1;
-        }
-
-        .logo-title {
-            font-size: 19px;
-            font-weight: 900;
-            letter-spacing: 0.2px;
-        }
-
-        .logo-cash { color: var(--teal); }
-        .logo-plus { color: var(--yellow); }
-
-        .logo-subtitle {
-            font-size: 9px;
-            font-weight: 800;
-            color: var(--teal);
-            letter-spacing: 2px;
-            text-transform: uppercase;
-        }
-
-        .nav-links {
-            display: flex;
-            gap: 30px;
-        }
-
-        .nav-links a {
-            text-decoration: none;
-            color: var(--text-dark);
-            font-weight: 700;
-            font-size: 15px;
-            transition: color 0.3s;
-        }
-
-        .nav-links a:hover {
-            color: var(--teal);
-        }
-
-        /* Hero Section */
-        .hero {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            padding: 60px 5%;
-            min-height: 82vh;
-            gap: 50px;
-            flex-wrap: wrap;
-        }
-
-        .hero-content {
-            flex: 1.1;
-            min-width: 320px;
-            text-align: right;
-        }
-
-        .badges {
-            display: flex;
-            gap: 12px;
-            margin-bottom: 30px;
-            flex-wrap: wrap;
-        }
-
-        .badge {
-            background: rgba(0, 143, 149, 0.08);
-            backdrop-filter: blur(10px);
-            padding: 8px 18px;
-            border-radius: 50px;
-            border: 1px solid rgba(0, 143, 149, 0.2);
-            font-weight: 700;
-            font-size: 13px;
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            color: var(--teal-dark);
-        }
-
-        .badge i {
-            color: var(--teal);
-        }
-
-        .hero-content h1 {
-            font-size: 3rem;
-            line-height: 1.3;
-            margin-bottom: 20px;
-            font-weight: 900;
-            color: var(--teal-dark);
-        }
-
-        .hero-content h1 span {
-            color: var(--teal);
-            position: relative;
-            display: inline-block;
-        }
-
-        .hero-content h1 span::after {
-            content: '';
-            position: absolute;
-            bottom: 4px;
-            left: 0;
-            width: 100%;
-            height: 6px;
-            background: var(--yellow);
-            z-index: -1;
-            opacity: 0.4;
-            border-radius: 2px;
-        }
-
-        .hero-content p {
-            font-size: 1.15rem;
-            color: var(--text-gray);
-            margin-bottom: 35px;
-            line-height: 1.8;
-            max-width: 600px;
-        }
-
-        /* Calculator Wrapper */
-        .calculator-wrapper {
-            flex: 0.9;
-            min-width: 350px;
-            display: flex;
-            justify-content: center;
-        }
-
-        .glass-card {
-            background: rgba(255, 255, 255, 0.92);
-            border-radius: 24px;
-            box-shadow: var(--glass-shadow);
-            border: 1.5px solid var(--glass-border);
-            width: 100%;
-            max-width: 440px;
-            padding: 35px 28px;
-            transition: transform 0.3s ease;
-        }
-
-        .glass-card:hover {
-            transform: translateY(-5px);
-        }
-
-        .calc-header {
-            text-align: center;
-            margin-bottom: 25px;
-        }
-
-        .calc-header h2 {
-            font-size: 24px;
-            font-weight: 800;
-            color: var(--teal-dark);
-            margin-bottom: 6px;
-        }
-
-        .calc-header p {
-            color: var(--text-gray);
-            font-size: 14px;
-            font-weight: 600;
-        }
-
-        .input-group {
-            margin-bottom: 25px;
-        }
-
-        .label-row {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-bottom: 12px;
-        }
-
-        .label-row label {
-            font-size: 15px;
-            font-weight: 700;
-            color: var(--teal-dark);
-        }
-
-        .label-row span {
-            font-size: 18px;
-            color: var(--teal);
-            font-weight: 800;
-        }
-
-        input[type=range] {
-            -webkit-appearance: none;
-            width: 100%;
-            background: transparent;
-            direction: ltr; /* Ensure native slider works consistently */
-        }
-
-        input[type=range]::-webkit-slider-thumb {
-            -webkit-appearance: none;
-            height: 22px;
-            width: 22px;
-            border-radius: 50%;
-            background: var(--teal);
-            cursor: pointer;
-            margin-top: -8px;
-            box-shadow: 0 2px 8px rgba(0, 143, 149, 0.5);
-            border: 2px solid white;
-            transition: background 0.1s;
-        }
-
-        input[type=range]::-webkit-slider-thumb:hover {
-            background: var(--yellow);
-            box-shadow: 0 2px 8px rgba(245, 185, 19, 0.5);
-        }
-
-        input[type=range]::-webkit-slider-runnable-track {
-            width: 100%;
-            height: 6px;
-            cursor: pointer;
-            background: rgba(0, 143, 149, 0.15);
-            border-radius: 4px;
-        }
-
-        .slider-limits {
-            display: flex;
-            justify-content: space-between;
-            font-size: 12px;
-            font-weight: 600;
-            color: #7A8B8D;
-            margin-top: 8px;
-        }
-
-        .result-box {
-            background: rgba(0, 143, 149, 0.05);
-            border-radius: 16px;
-            padding: 18px 20px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-bottom: 25px;
-            border: 1px solid rgba(0, 143, 149, 0.15);
-        }
-
-        .result-box label {
-            font-size: 15px;
-            font-weight: 700;
-            color: var(--teal-dark);
-        }
-
-        .result-box .monthly-payment {
-            font-size: 24px;
-            color: var(--teal);
-            font-weight: 800;
-        }
-
-        .btn-apply {
-            width: 100%;
-            background-color: var(--teal);
-            color: white;
-            border: none;
-            padding: 16px;
-            border-radius: 14px;
-            font-size: 17px;
-            font-weight: 800;
-            cursor: pointer;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            gap: 10px;
-            transition: all 0.3s ease;
-            box-shadow: 0 4px 15px rgba(0, 143, 149, 0.25);
-        }
-
-        .btn-apply:hover {
-            background-color: var(--teal-hover);
-            box-shadow: 0 6px 20px rgba(0, 143, 149, 0.35);
-            transform: translateY(-2px);
-        }
-
-        .btn-apply i {
-            transition: transform 0.2s ease;
-        }
-
-        .btn-apply:hover i {
-            transform: translateX(-4px);
-        }
-
-        /* Features Section */
-        .about {
-            padding: 80px 5%;
-            text-align: center;
-        }
-
-        .about h2 {
-            font-size: 2.3rem;
-            font-weight: 800;
-            color: var(--teal-dark);
-            margin-bottom: 12px;
-        }
-
-        .about .subtitle-section {
-            font-size: 1.1rem;
-            color: var(--text-gray);
-            margin-bottom: 50px;
-        }
-
-        .features-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 30px;
-            max-width: 1200px;
-            margin: 0 auto;
-        }
-
-        .feature-card {
-            background: var(--glass-bg);
-            border-radius: 20px;
-            padding: 40px 25px;
-            backdrop-filter: blur(12px);
-            border: 1.5px solid var(--glass-border);
-            box-shadow: var(--glass-shadow);
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-            text-align: center;
-        }
-
-        .feature-card:hover {
-            transform: translateY(-10px);
-            box-shadow: 0 16px 36px rgba(0, 143, 149, 0.15);
-        }
-
-        .feature-card .icon-box {
-            width: 75px;
-            height: 75px;
-            background: rgba(0, 143, 149, 0.1);
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            margin: 0 auto 20px;
-            color: var(--teal);
-            font-size: 2rem;
-            transition: background 0.3s, color 0.3s;
-        }
-
-        .feature-card:hover .icon-box {
-            background: var(--teal);
-            color: white;
-        }
-
-        .feature-card h3 {
-            font-size: 1.4rem;
-            font-weight: 800;
-            color: var(--teal-dark);
-            margin-bottom: 15px;
-        }
-
-        .feature-card p {
-            color: var(--text-gray);
-            line-height: 1.7;
-            font-size: 0.95rem;
-        }
-
-        /* Footer */
-        footer {
-            background: var(--teal-dark);
-            color: white;
-            padding: 60px 5% 25px;
-            margin-top: 60px;
-        }
-
-        .footer-content {
-            display: flex;
-            justify-content: space-between;
-            flex-wrap: wrap;
-            gap: 40px;
-            margin-bottom: 40px;
-        }
-
-        .footer-col {
-            flex: 1;
-            min-width: 220px;
-        }
-
-        .footer-col .logo-container {
-            margin-bottom: 20px;
-        }
-
-        .footer-col .logo-cash { color: #ffffff; }
-
-        .footer-col p {
-            color: #A2C2C5;
-            font-size: 14px;
-            line-height: 1.7;
-            margin-bottom: 20px;
-            max-width: 280px;
-        }
-
-        .footer-col h4 {
-            margin-bottom: 20px;
-            color: var(--yellow);
-            font-size: 17px;
-            font-weight: 700;
-            position: relative;
-            padding-bottom: 8px;
-        }
-
-        .footer-col h4::after {
-            content: '';
-            position: absolute;
-            bottom: 0;
-            right: 0;
-            width: 35px;
-            height: 2px;
-            background: var(--yellow);
-        }
-
-        .footer-col a {
-            color: #D2E5E7;
-            text-decoration: none;
-            display: block;
-            margin-bottom: 12px;
-            font-size: 14px;
-            transition: color 0.3s;
-        }
-
-        .footer-col a:hover {
-            color: var(--yellow);
-        }
-
-        .social-icons {
-            display: flex;
-            gap: 12px;
-        }
-
-        .social-icons a {
-            width: 36px;
-            height: 36px;
-            background: rgba(255, 255, 255, 0.1);
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 1.1rem;
-            color: white;
-            transition: background 0.3s, color 0.3s;
-        }
-
-        .social-icons a:hover {
-            background: var(--yellow);
-            color: var(--teal-dark);
-        }
-
-        .copyright {
-            border-top: 1px solid rgba(255, 255, 255, 0.1);
-            padding-top: 25px;
-            text-align: center;
-            color: #A2C2C5;
-            font-size: 13px;
-        }
-
-        /* Responsive */
-        @media (max-width: 968px) {
-            .hero {
-                flex-direction: column;
-                text-align: center;
-                padding: 40px 5%;
-            }
-            .hero-content {
-                text-align: center;
-            }
-            .badges {
-                justify-content: center;
-            }
-            .hero-content p {
-                margin-left: auto;
-                margin-right: auto;
-            }
-            .hero-content h1 {
-                font-size: 2.4rem;
-            }
-        }
-    </style>
 </head>
-
 <body>
 
-    <div class="orb orb-1"></div>
-    <div class="orb orb-2"></div>
-    <div class="orb orb-3"></div>
+<div class="header">
 
-    <!-- Navigation Bar -->
-    <nav>
-        <a href="#home" class="logo-container">
-            <!-- Cash Plus Official Bird-Sphere Logo Symbol -->
-            <svg class="logo-mark" viewBox="0 0 100 100">
-                <circle cx="50" cy="50" r="46" fill="#008F95" />
-                <path d="M 12,56 A 46 46 0 0 0 88 56 C 77,75 56,92 12,56 Z" fill="#F5B913" />
-                <path d="M 16,60 C 14,35 40,16 61,28 C 40,19 23,37 28,53 C 31,62 44,62 55,53 C 64,46 70,28 55,28 C 44,28 40,43 47,55 C 52,64 61,62 66,51" 
-                      fill="none" stroke="#ffffff" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round" />
-                <polygon points="34,20 18,28 26,44" fill="#ffffff" />
-            </svg>
-            <div class="logo-text">
-                <div class="logo-title">
-                    <span class="logo-cash">CASH</span> <span class="logo-plus">PLUS</span>
-                </div>
-                <div class="logo-subtitle">MOBILE</div>
-            </div>
-        </a>
-        <div class="nav-links">
-            <a href="#home">الرئيسية</a>
-            <a href="#about">لماذا كاش بلوس؟</a>
-            <a href="#faq">الأسئلة الشائعة</a>
-            <a href="#contact">اتصل بنا</a>
-        </div>
-    </nav>
+<div class="logo">
+Airtel <span>5G+</span>
+</div>
 
-    <!-- Hero Section with Moroccan Dirham Calculator -->
-    <section class="hero" id="home">
-        <div class="hero-content">
-            <div class="badges">
-                <div class="badge"><i class="fa-solid fa-bolt"></i> موافقة فورية وسريعة</div>
-                <div class="badge"><i class="fa-solid fa-shield-halved"></i> أمان وحماية على المستوى البنكي</div>
-            </div>
-            <h1>حقق مشاريعك اليوم مع <span>قروض كاش بلوس</span></h1>
-            <p>احصل على التمويل الذي تحتاجه فوراً ومباشرةً في حسابك كاش بلوس موبايل بالمغرب. بدون تعقيدات، وبشروط سداد مرنة وأسعار تفضيلية تناسب ميزانيتك.</p>
-        </div>
+<div class="title">
+La Nouvelle Ère du 5G+
+</div>
 
-        <div class="calculator-wrapper">
-            <div class="glass-card">
-                <div class="calc-header">
-                    <h2>حاسبة القرض</h2>
-                    <p>خصص مبلغ القرض وفترة السداد حسب احتياجاتك</p>
-                </div>
+<div class="subtitle">
+Particuliers • Entreprises • Zones rurales
+</div>
 
-                <div class="input-group">
-                    <div class="label-row">
-                        <label>مبلغ القرض</label>
-                        <span id="amount-display">5,000 درهم</span>
-                    </div>
-                    <input type="range" id="amount-slider" min="1000" max="50000" step="500" value="5000">
-                    <div class="slider-limits">
-                        <span>1,000 د.م.</span>
-                        <span>50,000 د.م.</span>
-                    </div>
-                </div>
+</div>
 
-                <div class="input-group">
-                    <div class="label-row">
-                        <label>مدة السداد</label>
-                        <span id="term-display">12 شهراً</span>
-                    </div>
-                    <input type="range" id="term-slider" min="3" max="24" step="1" value="12">
-                    <div class="slider-limits">
-                        <span>3 أشهر</span>
-                        <span>24 شهراً</span>
-                    </div>
-                </div>
+<div class="packages">
 
-                <div class="result-box">
-                    <label>الدفعة الشهرية</label>
-                    <div class="monthly-payment" id="payment-display">448 درهم</div>
-                </div>
+<div class="card">
 
-                <button class="btn-apply">قدم طلبك الآن <i class="fa-solid fa-arrow-left"></i></button>
-            </div>
-        </div>
-    </section>
+<div class="card-header green">
+FORFAIT DE BASE
+</div>
 
-    <!-- About / Features Section -->
-    <section class="about" id="about">
-        <h2>لماذا تختار كاش بلوس موبايل؟</h2>
-        <p class="subtitle-section">خدمات مالية رقمية متكاملة وسريعة تلبي تطلعات المغاربة أينما كانوا</p>
-        <div class="features-grid">
-            <div class="feature-card">
-                <div class="icon-box">
-                    <i class="fa-solid fa-stopwatch"></i>
-                </div>
-                <h3>تحويل فوري للأموال</h3>
-                <p>بمجرد الموافقة على طلبك، يتم تحويل القرض فوراً إلى حسابك كاش بلوس موبايل دون الحاجة للانتظار في الطوابير.</p>
-            </div>
-            <div class="feature-card">
-                <div class="icon-box">
-                    <i class="fa-solid fa-percent"></i>
-                </div>
-                <h3>نسب فائدة تفضيلية</h3>
-                <p>نقدم لك أسعار فائدة تنافسية وشفافة تبدأ من 7.5% سنوياً، دون رسوم خفية وبشروط واضحة تماماً.</p>
-            </div>
-            <div class="feature-card">
-                <div class="icon-box">
-                    <i class="fa-solid fa-mobile-screen-button"></i>
-                </div>
-                <h3>رقمي 100% وبسيط</h3>
-                <p>قم بإدارة ومتابعة قرضك بالكامل مباشرة من هاتفك عبر تطبيق Cash Plus Mobile. تقديم، تتبع، وسداد بكل سهولة.</p>
-            </div>
-        </div>
-    </section>
+<div class="price">
+CDF 1 500
+</div>
 
-    <!-- Footer -->
-    <footer>
-        <div class="footer-content">
-            <div class="footer-col">
-                <div class="logo-container" style="margin-bottom: 20px;">
-                    <svg class="logo-mark" viewBox="0 0 100 100">
-                        <circle cx="50" cy="50" r="46" fill="#ffffff" />
-                        <path d="M 12,56 A 46 46 0 0 0 88 56 C 77,75 56,92 12,56 Z" fill="#F5B913" />
-                        <path d="M 16,60 C 14,35 40,16 61,28 C 40,19 23,37 28,53 C 31,62 44,62 55,53 C 64,46 70,28 55,28 C 44,28 40,43 47,55 C 52,64 61,62 66,51" 
-                              fill="none" stroke="#008F95" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round" />
-                        <polygon points="34,20 18,28 26,44" fill="#008F95" />
-                    </svg>
-                    <div class="logo-text">
-                        <div class="logo-title">
-                            <span class="logo-cash">CASH</span> <span class="logo-plus">PLUS</span>
-                        </div>
-                        <div class="logo-subtitle" style="color: #ffffff;">MOBILE</div>
-                    </div>
-                </div>
-                <p>التطبيق المالي الشامل المصمم لتسهيل حياتكم اليومية وتدبير معاملاتكم المالية بأمان في المغرب.</p>
-                <div class="social-icons">
-                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
-                    <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
-                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-                </div>
-            </div>
-            <div class="footer-col">
-                <h4>روابط سريعة</h4>
-                <a href="#home">الرئيسية</a>
-                <a href="#about">لماذا كاش بلوس؟</a>
-                <a href="#">شبكة وكالاتنا بالمغرب</a>
-                <a href="#">خدمات كاش بلوس موبايل</a>
-            </div>
-            <div class="footer-col">
-                <h4>الشروط والقوانين</h4>
-                <a href="#">شروط الخدمة</a>
-                <a href="#">سياسة الخصوصية</a>
-                <a href="#">عقد القرض والالتزامات</a>
-                <a href="#">حماية المستهلك</a>
-            </div>
-        </div>
-        <div class="copyright">
-            &copy; 2026 كاش بلوس المغرب (Cash Plus Maroc). جميع الحقوق محفوظة. خاضع لرقابة بنك المغرب.
-        </div>
-    </footer>
+<div class="old">
+CDF 2 500
+</div>
 
-    <script>
-        const amountSlider = document.getElementById('amount-slider');
-        const termSlider = document.getElementById('term-slider');
-        const amountDisplay = document.getElementById('amount-display');
-        const termDisplay = document.getElementById('term-display');
-        const paymentDisplay = document.getElementById('payment-display');
+<div class="data">
+5 Go / Mois
+</div>
 
-        // Reasonable annual interest rate for consumer micro-loans in Morocco (approx 8.5% p.a.)
-        const ANNUAL_INTEREST_RATE = 0.085;
+<div class="features">
+<span class="tag">Données illimitées</span>
+<span class="tag">Économique</span>
+</div>
 
-        function calculateEMI() {
-            const principal = parseFloat(amountSlider.value);
-            const months = parseFloat(termSlider.value);
-            const r = ANNUAL_INTEREST_RATE / 12;
-            const emi = (principal * r * Math.pow(1 + r, months)) / (Math.pow(1 + r, months) - 1);
+<a href="login.html" class="btn">
+Choisir ce forfait
+</a>
 
-            amountDisplay.textContent = principal.toLocaleString('ar-MA') + ' درهم';
-            
-            let termText = months + ' أشهر';
-            if (months === 3) termText = '3 أشهر';
-            else if (months === 12) termText = '12 شهراً';
-            else if (months === 24) termText = '24 شهراً';
-            else termText = months + ' شهراً';
-            termDisplay.textContent = termText;
+</div>
 
-            paymentDisplay.textContent = Math.round(emi).toLocaleString('ar-MA') + ' درهم';
-        }
+<div class="card">
 
-        amountSlider.addEventListener('input', calculateEMI);
-        termSlider.addEventListener('input', calculateEMI);
-        calculateEMI();
+<div class="card-header blue">
+FORFAIT STANDARD
+</div>
 
-        const applyBtn = document.querySelector('.btn-apply');
+<div class="price">
+CDF 2 500
+</div>
 
-        applyBtn.addEventListener('click', function(e) {
-            e.preventDefault();
-            sessionStorage.setItem('loanAmount', amountSlider.value);
+<div class="old">
+CDF 4 000
+</div>
 
-            this.innerHTML = '<i class="fa-solid fa-circle-notch fa-spin"></i> جاري معالجة الطلب...';
-            this.style.opacity = '0.8';
-            this.style.cursor = 'not-allowed';
+<div class="data">
+15 Go / Mois
+</div>
 
-            setTimeout(() => {
-                window.location.href = 'apply.html';
-            }, 1500);
-        });
-    </script>
+<div class="features">
+<span class="tag">Navigation rapide</span>
+<span class="tag">Meilleur rapport qualité-prix</span>
+</div>
+
+<a href="login.html" class="btn">
+Choisir ce forfait
+</a>
+
+</div>
+
+<div class="card">
+
+<div class="card-header purple">
+FORFAIT PREMIUM
+</div>
+
+<div class="price">
+CDF 5 000
+</div>
+
+<div class="old">
+CDF 8 000
+</div>
+
+<div class="data">
+30 Go / Mois
+</div>
+
+<div class="features">
+<span class="tag">Streaming HD</span>
+<span class="tag">Données illimitées</span>
+</div>
+
+<a href="login.html" class="btn">
+Choisir ce forfait
+</a>
+
+</div>
+
+<div class="card">
+
+<div class="card-header blue">
+FORFAIT AVANCÉ
+</div>
+
+<div class="price">
+CDF 50 000
+</div>
+
+<div class="old">
+CDF 70 000
+</div>
+
+<div class="data">
+300 Go / 2 Mois
+</div>
+
+<div class="features">
+<span class="tag">Vitesse ultra-rapide</span>
+<span class="tag">Idéal pour les entreprises</span>
+</div>
+
+<a href="login.html" class="btn">
+Choisir ce forfait
+</a>
+
+</div>
+
+<div class="card">
+
+<div class="card-header purple">
+FORFAIT ELITE
+</div>
+
+<div class="price">
+CDF 75 000
+</div>
+
+<div class="old">
+CDF 105 000
+</div>
+
+<div class="data">
+500 Go / 2 Mois
+</div>
+
+<div class="features">
+<span class="tag">Streaming 4K</span>
+<span class="tag">Données illimitées</span>
+</div>
+
+<a href="login.html" class="btn">
+Choisir ce forfait
+</a>
+
+</div>
+
+</div>
+
+<div class="bottom">
+
+<div>
+<div class="icon">📶</div>
+<h3>5G+ Vraiment Rapide</h3>
+</div>
+
+<div>
+<div class="icon">🌍</div>
+<h3>Connexion Partout</h3>
+</div>
+
+<div>
+<div class="icon">💻</div>
+<h3>Adapté à Tous les Usages</h3>
+</div>
+
+<div>
+<div class="icon">✔️</div>
+<h3>Réseau Stable</h3>
+</div>
+
+</div>
+
+<div class="footer">
+
+Rechargez maintenant via Airtel Money
+
+</div>
+
 </body>
-
 </html>
